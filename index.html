@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerno:Photo Beta</title>
+<meta name="description" content="Cerno:Photo is a Mac app for photographers: import and cull a card, then organize, search and share your whole library. Download the free beta.">
+<style>
+  :root {
+    --bg: #f5f5f7; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73;
+    --line: #d2d2d7; --blue: #0a6cff; --blue-hover: #0057d9; --note: #fff8e6; --note-line: #f0d48a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161617; --card: #1f1f21; --text: #f5f5f7; --muted: #a1a1a6;
+      --line: #3a3a3c; --blue: #2f86ff; --blue-hover: #5a9dff; --note: #2b2615; --note-line: #6b5a24;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 16px 64px; }
+  h1 { font-size: 44px; line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+  h1 span { color: var(--muted); font-weight: 500; }
+  .lead { font-size: 21px; color: var(--muted); margin: 0 0 32px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 28px; margin: 0 0 20px; }
+  .download {
+    display: inline-block; background: var(--blue); color: #fff; text-decoration: none;
+    font-weight: 600; font-size: 19px; padding: 14px 26px; border-radius: 12px;
+  }
+  .download:hover { background: var(--blue-hover); }
+  .small { color: var(--muted); font-size: 15px; margin: 14px 0 0; }
+  h2 { font-size: 22px; margin: 0 0 12px; }
+  ol, ul { margin: 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  .note { background: var(--note); border-color: var(--note-line); }
+  a { color: var(--blue); }
+  footer { color: var(--muted); font-size: 14px; margin-top: 36px; }
+  @media (max-width: 520px) { h1 { font-size: 34px; } .lead { font-size: 18px; } .card { padding: 20px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cerno:Photo <span>Beta</span></h1>
+  <p class="lead">A Mac app for photographers. Import and cull a card, then organize, search and share your whole library.</p>
+
+  <div class="card">
+    <a class="download" href="https://github.com/geoffreydaniels/cerno-photo-beta/releases/latest/download/Cerno-Photo-Beta.dmg">Download Cerno:Photo Beta V3</a>
+    <p class="small">Free. About 7 MB. For Macs with Apple silicon (M1 or newer) running macOS 14 Sonoma or newer. Checked by Apple for malicious software.</p>
+  </div>
+
+  <div class="card">
+    <h2>Install</h2>
+    <ol>
+      <li>Open the downloaded file, Cerno-Photo-Beta.dmg.</li>
+      <li>Drag <strong>Cerno Photo</strong> onto <strong>Applications</strong>.</li>
+      <li>Open Cerno Photo from your Applications folder.</li>
+    </ol>
+    <p class="small">The <a href="https://github.com/geoffreydaniels/cerno-photo-beta/releases/latest/download/Cerno-Photo-User-Guide.pdf">User Guide (PDF)</a> explains everything the app does. The same guide is in the app under Help.</p>
+  </div>
+
+  <div class="card note">
+    <h2>This is a test version</h2>
+    <p style="margin:0">Keep your usual backups of your photos. Cerno:Photo never deletes a photo without asking you first, but it is still being tested. The app doesn't update itself yet, so come back to this page for each new beta.</p>
+  </div>
+
+  <div class="card">
+    <h2>What's new in Beta V3</h2>
+    <ul>
+      <li>Apple has checked this copy, so it opens without a trip to Privacy &amp; Security.</li>
+      <li>Collections: keep your own lists of photos in Categories, such as "Bonaire 2011" in "Travel".</li>
+      <li>Manage Collections suggests Collections from what's in your photos, or from your old Lightroom catalogs.</li>
+      <li>Move a Collection to another Category from its right-click menu, or by dragging it.</li>
+      <li>Smoother dragging in the Folders list.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Feedback</h2>
+    <p style="margin:0">Tell us what works and what doesn't: <a href="mailto:geoff.daniels@verizon.net?subject=Cerno%3APhoto%20Beta%20feedback">email Geoff</a>. Screenshots are welcome.</p>
+  </div>
+
+  <footer>Cerno:Photo is in beta. Older Beta copies: <a href="https://github.com/geoffreydaniels/cerno-photo-beta/releases">all releases</a>.</footer>
+</main>
+</body>
+</html>
