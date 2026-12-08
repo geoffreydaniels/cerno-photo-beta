@@ -5,5 +5,22 @@
     <link>https://geoffreydaniels.github.io/cerno-photo-beta/</link>
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
+    <item>
+      <title>Cernō:Photo Beta V11</title>
+      <pubDate>Tue, 08 Dec 2026 22:28:28 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>Beta V11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Check for Updates.</b> Cernō:Photo now looks for a newer beta once a day and offers to install it. You can also choose Cernō:Photo › Check for Updates… at any time.</li>
+<li><b>Duplicates locks stay in Duplicates.</b> A locked folder is only protected on the Duplicates screen; in the rest of the Library you can move any photo. Your locks are remembered for next time.</li>
+<li><b>No black box at launch.</b> The small black box under Add Folder or Drive… no longer appears while the Library opens.</li>
+<li><b>Import's Filter matches Library's.</b> The same Filter panel, on the card's photos, including camera settings such as ISO, shutter speed, aperture and lens.</li>
+<li><b>Switch between two cards.</b> With two cards in, pick either one from the Import From menu. When you eject one, the other opens by itself.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v11/Cerno-Photo-Beta.dmg" length="72233908" type="application/octet-stream" sparkle:edSignature="rFTtAI9F5PK7eSSElwBx4hwV5WQBdWPaozLvTLC8olSljzMrbK1m2FxD0v/fzJukFuNqkLry/nXj7HIIrRH5Bg=="/>
+    </item>
   </channel>
 </rss>
