@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Cernō:Photo Beta</title>
+    <link>https://geoffreydaniels.github.io/cerno-photo-beta/</link>
+    <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
+    <language>en</language>
+  </channel>
+</rss>
