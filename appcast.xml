@@ -6,6 +6,23 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V12</title>
+      <pubDate>Thu, 10 Dec 2026 19:17:34 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>Beta V12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Import from a camera by USB.</b> Cameras that don't show up as a card, such as Fujifilm X cameras and many Canon and Nikon cameras, now appear under Cards in Import From. Cernō:Photo copies their photos to this Mac first, without changing anything on the camera, and then they open just like a card's.</li>
+<li><b>Move Camera Copies to Trash.</b> Once your keepers from a camera are imported, Import From offers to move those copies to the Trash. It asks first and shows how much space it frees.</li>
+<li><b>Arrow keys in Compare.</b> Left and Right move the teal frame to the previous or next photo. Reject moves on to the next photo, and giving stars to a kept photo moves on too.</li>
+<li><b>Return opens a burst.</b> While Cull is on, select a burst and press Return to open it; press Return or Esc to close it.</li>
+<li><b>Mark for Holding.</b> In Duplicates, the switch under each copy now reads Keep / Mark for Holding, because it only marks a photo until you click Move Marked to Holding….</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v12/Cerno-Photo-Beta.dmg" length="36916207" type="application/octet-stream" sparkle:edSignature="o2drMzpPBQi/onWUqlwpCNBk9NF75T3K8doxNRBjDBXN4aGAJnLkqF+KaAnMkYuh0/w5pLJyC5Hk/lYLu3mHBQ=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V11</title>
       <pubDate>Tue, 08 Dec 2026 22:28:28 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
