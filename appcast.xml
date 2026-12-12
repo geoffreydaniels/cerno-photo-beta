@@ -6,6 +6,26 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V13</title>
+      <pubDate>Sat, 12 Dec 2026 22:42:16 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>Beta V13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Play your videos.</b> Cernō:Photo now shows and plays the videos from your camera or phone, in Import and in Library. Press Space to play. You can save any frame as a photo, or use it as the video's thumbnail. Library shows each video's length on its tile.</li>
+<li><b>Compare up to four videos together.</b> They play from one button and one slider, and you hear the one you click. A strip under each video draws its sound.</li>
+<li><b>Line up several cameras.</b> When the videos share a timecode, Compare can show the same instant in all of them. Arrows under each video line it up by hand, one frame or one second at a time.</li>
+<li><b>Sony professional video (MXF).</b> MXF clips import like other videos. To see and play them, install Apple's free Pro Video Formats first. This is new and still being tested with real footage, so please tell us how it works for you.</li>
+<li><b>Find videos by what's in them.</b> Better Search and People now read videos as well as photos, and Play starts where the video matches your search or first shows the person.</li>
+<li><b>Search finds folders.</b> Folders whose names match your search are listed above the photos. Click one to open it.</li>
+<li><b>Safer camera import by USB.</b> Cernō:Photo reminds you that a card reader is faster, offers to move the camera copies to the Trash after a verified import, and lists them in Settings › Import.</li>
+<li><b>One color everywhere.</b> Cernō's teal now looks the same on every Mac, whatever your Accent color setting.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v13/Cerno-Photo-Beta.dmg" length="33774641" type="application/octet-stream" sparkle:edSignature="7PZVWFWQo5SZexI/uKtJqota61+Iyl1WVu+VRa8m+IlkODhIPyLzFBtwJy983XNkgvQldLH7cicQXgqZX3rWBA=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V12</title>
       <pubDate>Thu, 10 Dec 2026 19:17:34 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
