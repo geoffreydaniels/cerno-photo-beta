@@ -6,6 +6,24 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V14</title>
+      <pubDate>Mon, 14 Dec 2026 23:45:34 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>Beta V14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Line up cameras by their sound.</b> When several cameras filmed the same event without a shared timecode, choose the videos in Compare and click Line Up by Sound.</li>
+<li><b>Find this moment in other videos.</b> Right-click a video shown full size and choose Find This Moment in Other Videos…. Cernō:Photo listens for the same sound in your other videos, lists where it is, and can show them side by side at that moment. It can often find another take of the same passage too. This is new and still being tested with real footage, so please tell us how it works for you.</li>
+<li><b>Search for musical instruments.</b> With Better Search, type “oboe”, “trumpet” or “conductor” to find photos and videos that show one. A video starts where the instrument shows best.</li>
+<li><b>Search looks at more of each video.</b> Cernō:Photo now reads a frame every 15 seconds. After you update, click Prepare N photos and videos for search in the left panel to have your videos read again.</li>
+<li><b>Rotate photos.</b> In Library, Rotate Left and Rotate Right are in the Edit menu and the right-click menu. Your photo files aren't changed, and Reset Rotation takes it back.</li>
+<li><b>Photos the right way up.</b> Photos turned in Lightroom no longer show the wrong way up when two Lightroom catalogs disagree.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v14/Cerno-Photo-Beta.dmg" length="35112956" type="application/octet-stream" sparkle:edSignature="dTtyzRefzoItmHh9dJlj+Yp7rOrQILMToGOCB436V2tWFrVWGqt69u9LAgy7VTgez9f0prIwIIYZxMfDwX4CBA=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V13</title>
       <pubDate>Sat, 12 Dec 2026 22:42:16 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
