@@ -6,6 +6,34 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V16</title>
+      <pubDate>Tue, 22 Dec 2026 04:34:53 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>Beta V16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Search for words and numbers in photos.</b> Type a runner's bib number or the name on a sign. To have your photos read for words and colors, click Prepare N photos and videos for search in the left panel once.</li>
+<li><b>Search by color.</b> Type “red”, “blue tones” or “black and white”, or choose colors in Filter.</li>
+<li><b>Leave photos out.</b> Start a Library search with “not”, such as “not people”.</li>
+<li><b>Suggested keywords.</b> Cernō:Photo can suggest keywords from what's in your photos, in Import and Library. It's off until you turn it on, and nothing is saved until you add it.</li>
+<li><b>Keyword what you found.</b> After a search, click Select Best Matches and add the words you searched for with one click.</li>
+<li><b>Place names.</b> With Map on, photos with a GPS position get the name of the place, which you can search for and copy into IPTC City, State and Country. Only the map position is sent to Apple, never a photo, and you can turn this off in Settings › Map.</li>
+<li><b>Set a location.</b> Add a location to photos that have none, or copy it from one photo to others. It's saved in the sidecar beside the photo, never in the photo.</li>
+<li><b>People together.</b> Click one name, then Command-click others, to see only the photos with all of them.</li>
+<li><b>Explore Lens Use.</b> See which lenses and focal lengths you use most, and which ones your best photos come from. Click a bar to see its photos.</li>
+<li><b>A clearer Filter.</b> Camera and Lens have their own sections, and ISO is now a slider.</li>
+<li><b>Best First.</b> A new choice in the Sort menu puts the photos that look best at the top, using Apple's image analysis on your Mac. It needs macOS 15 or later.</li>
+<li><b>Better help with bursts.</b> Cull shows who's smiling and marks the shot with the best faces, and a brighter shot no longer counts as sharper only because it's brighter.</li>
+<li><b>Motion Blur in Photo Check.</b> A new list of photos that may be smeared by camera movement. It only suggests; nothing is moved.</li>
+<li><b>Export copies.</b> Copy any selected photos, or a whole Collection, into a new folder with File › Export….</li>
+<li><b>Thirds grid.</b> Press Option-G to show thirds lines over a photo in the full size view and in Compare.</li>
+<li><b>User Guide.</b> The guide, in the app under Help and as a PDF, covers all of the above.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v16/Cerno-Photo-Beta.dmg" length="36514811" type="application/octet-stream" sparkle:edSignature="dWCX6sR+sVn6C11IDH7HBLNZZNEGhWI8sZj30KnJYVb8QTfFbfkmU9YBPOjBIy54yFZ5+K89hJeCO5z02fDiCg=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V15</title>
       <pubDate>Sat, 19 Dec 2026 19:48:38 GMT</pubDate>
       <sparkle:version>14</sparkle:version>
