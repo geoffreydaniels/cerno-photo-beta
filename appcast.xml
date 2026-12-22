@@ -7,7 +7,7 @@
     <language>en</language>
     <item>
       <title>Cernō:Photo Beta V16</title>
-      <pubDate>Tue, 22 Dec 2026 04:34:53 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:00:18 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>Beta V16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -17,7 +17,7 @@
 <li><b>Search by color.</b> Type “red”, “blue tones” or “black and white”, or choose colors in Filter.</li>
 <li><b>Leave photos out.</b> Start a Library search with “not”, such as “not people”.</li>
 <li><b>Suggested keywords.</b> Cernō:Photo can suggest keywords from what's in your photos, in Import and Library. It's off until you turn it on, and nothing is saved until you add it.</li>
-<li><b>Keyword what you found.</b> After a search, click Select Best Matches and add the words you searched for with one click.</li>
+<li><b>Keyword what you found.</b> After a search, click Select Best Matches from Search and add the words you searched for with one click.</li>
 <li><b>Place names.</b> With Map on, photos with a GPS position get the name of the place, which you can search for and copy into IPTC City, State and Country. Only the map position is sent to Apple, never a photo, and you can turn this off in Settings › Map.</li>
 <li><b>Set a location.</b> Add a location to photos that have none, or copy it from one photo to others. It's saved in the sidecar beside the photo, never in the photo.</li>
 <li><b>People together.</b> Click one name, then Command-click others, to see only the photos with all of them.</li>
@@ -31,7 +31,7 @@
 <li><b>User Guide.</b> The guide, in the app under Help and as a PDF, covers all of the above.</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v16/Cerno-Photo-Beta.dmg" length="36514811" type="application/octet-stream" sparkle:edSignature="dWCX6sR+sVn6C11IDH7HBLNZZNEGhWI8sZj30KnJYVb8QTfFbfkmU9YBPOjBIy54yFZ5+K89hJeCO5z02fDiCg=="/>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v16/Cerno-Photo-Beta.dmg" length="36039758" type="application/octet-stream" sparkle:edSignature="1D/ElSKWuKhA+g4tj9rq4xxpokqdmwLyivqxRZtWxIwZsL8y63txmCY5naPGKDyrGKTJM63unoBE2bKr7/2ZDA=="/>
     </item>
     <item>
       <title>Cernō:Photo Beta V15</title>
