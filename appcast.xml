@@ -7,7 +7,7 @@
     <language>en</language>
     <item>
       <title>Cernō:Photo Beta V16</title>
-      <pubDate>Tue, 22 Dec 2026 05:00:18 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:14:54 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>Beta V16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -31,7 +31,7 @@
 <li><b>User Guide.</b> The guide, in the app under Help and as a PDF, covers all of the above.</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v16/Cerno-Photo-Beta.dmg" length="36039758" type="application/octet-stream" sparkle:edSignature="1D/ElSKWuKhA+g4tj9rq4xxpokqdmwLyivqxRZtWxIwZsL8y63txmCY5naPGKDyrGKTJM63unoBE2bKr7/2ZDA=="/>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v16/Cerno-Photo-Beta.dmg" length="36716314" type="application/octet-stream" sparkle:edSignature="PyvpBkq+GIIFl3qzyS3byVs1l2d47S3ucHxlKAMy99vJ0mOMBYJg2LcebGQWzC4/hmUYe9M+5Boxo0gWaab9Bg=="/>
     </item>
     <item>
       <title>Cernō:Photo Beta V15</title>
