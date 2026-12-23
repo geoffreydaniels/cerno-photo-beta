@@ -6,6 +6,21 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V17</title>
+      <pubDate>Wed, 23 Dec 2026 21:04:23 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>Beta V17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Faces are found in camera JPEGs and iPhone photos.</b> Cernō:Photo used to miss most faces in a JPEG straight from a camera. After updating, click Find people in N photos and videos in the People section once. Names you've already given stay.</li>
+<li><b>People to name in a small Library.</b> A Library of up to 5,000 photos now offers someone to name from 3 faces instead of 5.</li>
+<li><b>Choose the number yourself.</b> In Settings › Details Panel, set Offer people to name from to 2, 3 or 5 faces, or leave it on Automatic.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v17/Cerno-Photo-Beta.dmg" length="36071386" type="application/octet-stream" sparkle:edSignature="IAFJqOnWQKcJ5b7cAEWkxPGQ836fkUyfmHqNo4HcoZOCnvBKR4sjYVDC3hz65qmT6A4uSHViA/teAW9XDCEgDg=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V16</title>
       <pubDate>Tue, 22 Dec 2026 05:14:54 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
