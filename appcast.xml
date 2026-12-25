@@ -6,6 +6,22 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V18</title>
+      <pubDate>Fri, 25 Dec 2026 14:29:45 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>Beta V18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>More Capture One edits show.</b> Edits made with styles and mask layers now appear in Library, from catalogs and sessions.</li>
+<li><b>Capture One variants.</b> A photo with extra variants has a Variants menu in the full size view, and you can compare them in Compare Edits.</li>
+<li><b>Sharp pictures of Capture One edits.</b> After a Refresh, Capture One makes them in the background while your catalog or session is open in it. The first time, click Make Sharp Pictures Now in Settings › Editors.</li>
+<li><b>Edits stay when a drive is unplugged.</b> Capture One and Greycard edits keep showing while the drive, catalog or session they came from isn't connected.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v18/Cerno-Photo-Beta.dmg" length="36212567" type="application/octet-stream" sparkle:edSignature="7L2ypLwfxP/jL/ZReFsLPP+mJj13SckPMWmHol7W0dlkbZl6cCgSGHyQgf/hTiPxv3CCvE9nZgV3onBxc514AQ=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V17</title>
       <pubDate>Wed, 23 Dec 2026 21:04:23 GMT</pubDate>
       <sparkle:version>16</sparkle:version>
