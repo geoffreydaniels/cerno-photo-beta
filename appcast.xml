@@ -6,6 +6,26 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V19</title>
+      <pubDate>Sun, 27 Dec 2026 01:00:23 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>Beta V19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Edits show by themselves.</b> Come back to Library after editing in Greycard or DxO PhotoLab, and your new edits appear, usually within a few seconds.</li>
+<li><b>Pick up edits?</b> After editing in Lightroom or Photos, the Refresh button glows and a small panel offers to bring in your edits.</li>
+<li><b>Greycard versions.</b> Each version you make in Greycard shows, with its own picture. The grid shows the one you changed last, and the others are in the Versions menu in the full size view.</li>
+<li><b>Up to 12 photos in Compare.</b> A new Photos Shown slider chooses how many you see, from 2 to 12.</li>
+<li><b>Compare Edits lines up different crops.</b> When two versions of a photo are cropped differently, both sides show the part they share, at the same size. Click Match Crops to turn this off.</li>
+<li><b>People together, with one click.</b> With a name chosen in People, point at another name to see how many photos have both, and click the teal + to add that person. Click the - beside a chosen name to take that person out.</li>
+<li><b>Search tips.</b> Click the ? at the end of Library's search box, for example to find a photo by its exact file name.</li>
+<li><b>Clearer labels on bursts.</b> Labels such as Sharpest and Soft now look the same in the grid and in Compare.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v19/Cerno-Photo-Beta.dmg" length="36511585" type="application/octet-stream" sparkle:edSignature="dCloava0BlqPL0ZHJzZWJGF1z9lPlSXmMZ7KVyVKZH6Kn1sjjhXxSnU6I5qjCm5fYtx4udxrgOdfdRW68lrACg=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V18</title>
       <pubDate>Fri, 25 Dec 2026 14:29:45 GMT</pubDate>
       <sparkle:version>17</sparkle:version>
