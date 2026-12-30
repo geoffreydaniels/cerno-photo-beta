@@ -6,6 +6,29 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V20</title>
+      <pubDate>Wed, 30 Dec 2026 04:38:05 GMT</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>Beta V20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>ROI Select works on turned photos.</b> You can now mark a subject in photos turned with Rotate or in Lightroom. If no subject is found where you click, the circle that marks the spot has handles, so you can move and reshape it.</li>
+<li><b>Compare opens to suit your photos.</b> Portrait photos stand side by side, up to four in a row, and landscape photos open one above the other. The Photos Shown slider says how many there are to show.</li>
+<li><b>A box under Cull.</b> It shows how far the search for bursts has come and how many it found, with a button to show only the bursts.</li>
+<li><b>People together, better sorted.</b> With several names chosen, the photos of only those people come first. Then come the photos with others you've named, and last the ones with somebody who has no name yet.</li>
+<li><b>Name People and Strangers.</b> Click Name People… under a photo to say who is in it, or mark people who don't need a name as strangers. You can bring a stranger back at any time.</li>
+<li><b>Small tips.</b> Now and then a tip points at something you haven't used yet. Each shows once, and you can turn them off in Settings › Culling.</li>
+<li><b>Print the keyboard shortcuts.</b> Press Command-/ and click Print… to print them or save them as a PDF.</li>
+<li><b>JPEG folders on a card.</b> Which folder? now lists folders that hold only JPEG or HEIC photos too.</li>
+<li><b>A clearer backup summary.</b> It says whether your photos are safe. When a Capture One catalog has changed, the backup saves the new version beside the older copy.</li>
+<li><b>Fewer surprises.</b> Dragging a button or slider in the top bar no longer moves the window, and a click outside a text box lets you use the keyboard shortcuts again.</li>
+<li><b>User Guide.</b> The guide, in the app under Help and as a PDF, covers what's new.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v20/Cerno-Photo-Beta.dmg" length="37055765" type="application/octet-stream" sparkle:edSignature="ce1FNVaS6u7xz/SLCmNcMf2mCNHV0HlFFE6NkVUXfmuNGJSPZuc0M9ruKeO673QVZoWcTeWkYDKmK7ihvhC5Cw=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V19</title>
       <pubDate>Sun, 27 Dec 2026 01:00:23 GMT</pubDate>
       <sparkle:version>18</sparkle:version>
