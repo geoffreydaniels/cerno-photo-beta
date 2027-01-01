@@ -6,6 +6,27 @@
     <description>New betas of Cernō:Photo, for the app's Check for Updates.</description>
     <language>en</language>
     <item>
+      <title>Cernō:Photo Beta V21</title>
+      <pubDate>Fri, 01 Jan 2027 21:48:26 GMT</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>Beta V21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Two freezes fixed.</b> In Library, Cernō:Photo could stop responding when you opened Details after making the window narrower, most easily in Photo Check. It no longer does.</li>
+<li><b>Thumbnails no longer overlap.</b> Moving the Thumbnail Size slider in Library could leave photos lying over each other. They now always keep to their own place.</li>
+<li><b>A clicked photo always shows its frame.</b> In Library, now and then a photo was selected without its teal frame, as if the click hadn't worked.</li>
+<li><b>Name someone whose face isn't visible.</b> Right-click a photo, choose Name People…, then Add Someone…. The photo then counts as theirs everywhere. It works on several selected photos too.</li>
+<li><b>Find photos edited in more than one app.</b> In Library, click Filter and tick In more than one editor, under Edited. These are the best ones to open in Compare Edits.</li>
+<li><b>Less waiting in Backup.</b> A backup checks your catalogs and other files once instead of repeating the check, and opens an edit file only when its size or date has changed.</li>
+<li><b>An amber 0 in People.</b> With a name chosen, point at another person. If no photo has them both, the count turns to an amber 0.</li>
+<li><b>Tips are easier to spot.</b> The small tips now have a teal edge with a soft shimmer.</li>
+<li><b>User Guide.</b> The guide, in the app under Help and as a PDF, covers what's new.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/geoffreydaniels/cerno-photo-beta/releases/download/beta-v21/Cerno-Photo-Beta.dmg" length="37170927" type="application/octet-stream" sparkle:edSignature="PkQRCNxPbE6QEQ2Xa44ZpbE6uqaoiUlzzcOhCCF+GsA6kCogejUw3b4Y310dvA53gLNfg/mGRjILycjdokQhAA=="/>
+    </item>
+    <item>
       <title>Cernō:Photo Beta V20</title>
       <pubDate>Wed, 30 Dec 2026 04:38:05 GMT</pubDate>
       <sparkle:version>19</sparkle:version>
